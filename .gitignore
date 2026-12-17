@@ -1,0 +1,10 @@
+/bin/
+/assets/*
+!/assets/README.md
+*.layout*
+*.csv
+*.mp4
+*.exe
+*.log
+.env*
+.vs/
